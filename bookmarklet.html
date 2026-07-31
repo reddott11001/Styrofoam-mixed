@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Styrofoam mixed v1.0 - Bookmarklet Installer</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: 'Google Sans', Roboto, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    .card {
+      background: #1e1e1e;
+      border: 2px solid #00b300;
+      border-radius: 16px;
+      padding: 32px;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    }
+    h1 {
+      margin-top: 0;
+      color: #00e676;
+    }
+    p {
+      color: #ccc;
+      line-height: 1.6;
+    }
+    .bookmark-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #00b300 0%, #005000 100%);
+      color: #ffffff !important;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: 30px;
+      border: 2px solid #ffffff;
+      margin: 20px 0;
+      box-shadow: 0 4px 15px rgba(0,255,0,0.4);
+      cursor: move;
+    }
+    .step {
+      background: #282828;
+      border-radius: 8px;
+      padding: 12px;
+      margin: 10px 0;
+      text-align: left;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Styrofoam mixed v1.0</h1>
+    <p>Tarik & Lepas (Drag & Drop) tombol di bawah ini ke **Bookmarks Bar** browser Anda:</p>
+
+    <!-- Drag this link to Bookmark Bar -->
+    <a class="bookmark-btn" id="bmlink" href="">🎬 Styrofoam Theme</a>
+
+    <div class="step">1️⃣ Pastikan Bookmarks Bar browser Anda terlihat (Tekan <b>Ctrl + Shift + B</b>).</div>
+    <div class="step">2️⃣ Tarik (Drag) tombol hijau di atas ke Bookmarks Bar.</div>
+    <div class="step">3️⃣ Buka <b>Google Classroom</b> lalu klik bookmark <b>🎬 Styrofoam Theme</b>!</div>
+  </div>
+
+  <script>
+    // Set href to bookmarklet code from txt
+    fetch('bookmarklet.txt')
+      .then(res => res.text())
+      .then(code => {
+        document.getElementById('bmlink').href = code.trim();
+      });
+  </script>
+
+</body>
+</html>
