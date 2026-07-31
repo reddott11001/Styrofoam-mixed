@@ -161,6 +161,7 @@
     // ============================================================
     // 2. VIDEO BACKGROUND LAYER & SETTINGS RESTORATION
     // ============================================================
+    var APP_ICON_URI = "data:image/png;base64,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";
     var currentBlobUrl = null;
     var videoLayerInitialized = false;
 
@@ -285,24 +286,32 @@
         var headerRow = document.createElement('div');
         setStyle(headerRow, 'display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;');
 
+        var titleContainer = document.createElement('div');
+        setStyle(titleContainer, 'display:flex; align-items:center; gap:8px;');
+        var titleImg = document.createElement('img');
+        titleImg.src = APP_ICON_URI;
+        setStyle(titleImg, 'width:24px; height:24px; border-radius:4px; object-fit:contain;');
         var titleSpan = document.createElement('span');
-        titleSpan.textContent = '🎥 Video Background Settings';
+        titleSpan.textContent = 'Video Background Settings';
+        setStyle(titleSpan, 'font-size:18px; font-weight:bold; color:#ffffff;');
+        titleContainer.appendChild(titleImg);
+        titleContainer.appendChild(titleSpan);
         setStyle(titleSpan, 'font-size:18px; font-weight:bold; color:#ffffff;');
 
         var closeBtn = document.createElement('button');
         closeBtn.textContent = '✕';
         setStyle(closeBtn, 'background:#2e2e2e; color:#aaa; border:none; width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:16px;');
 
-        headerRow.appendChild(titleSpan);
+        headerRow.appendChild(titleContainer);
         headerRow.appendChild(closeBtn);
 
         // --- Drop Zone ---
         var dropBox = document.createElement('div');
         setStyle(dropBox, 'border:2px dashed #333; border-radius:14px; padding:28px 16px; text-align:center; background:#222; margin-bottom:16px;');
 
-        var icon = document.createElement('span');
-        icon.textContent = '🎬';
-        setStyle(icon, 'font-size:38px; display:block; margin-bottom:8px;');
+        var icon = document.createElement('img');
+        icon.src = APP_ICON_URI;
+        setStyle(icon, 'width:48px; height:48px; display:block; margin:0 auto 8px auto; border-radius:6px; object-fit:contain;');
 
         var desc = document.createElement('div');
         desc.textContent = 'Select a video file from your computer';
@@ -585,7 +594,13 @@
 
         var btn = document.createElement('button');
         btn.id = 'ag-top-bar-btn';
-        btn.textContent = '🎥 Video Background';
+        var btnImg = document.createElement('img');
+        btnImg.src = APP_ICON_URI;
+        setStyle(btnImg, 'width:18px; height:18px; border-radius:3px; object-fit:contain;');
+        var btnTxt = document.createElement('span');
+        btnTxt.textContent = 'Video Background';
+        btn.appendChild(btnImg);
+        btn.appendChild(btnTxt);
         btn.title = 'Click to open Video Background settings';
         btn.setAttribute('style', [
             'position: fixed !important',
